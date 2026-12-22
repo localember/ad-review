@@ -148,9 +148,9 @@
    "locations": "Temple, Waco & Killeen",
    "type": "static",
    "format_label": "Static 4:5",
-   "feed_image": "assets/WL-A-4x5.png",
+   "feed_image": "assets/WL-A-4x5.png?v=20261222",
    "aspect": "4x5",
-   "story_image": "assets/WL-A-9x16.png"
+   "story_image": "assets/WL-A-9x16.png?v=20261222"
   },
   {
    "code": "WL-B",
@@ -165,9 +165,9 @@
    "locations": "Temple, Waco & Killeen",
    "type": "static",
    "format_label": "Static 4:5",
-   "feed_image": "assets/WL-B-4x5.png",
+   "feed_image": "assets/WL-B-4x5.png?v=20261222",
    "aspect": "4x5",
-   "story_image": "assets/WL-B-9x16.png"
+   "story_image": "assets/WL-B-9x16.png?v=20261222"
   }
  ],
  "submit_url": "https://hook.us2.make.com/2y6u39nljm2jc6pdey6f85y4kpk26nhg",
