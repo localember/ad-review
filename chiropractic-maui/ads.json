@@ -1,0 +1,90 @@
+{
+ "client": {
+  "practice": "Chiropractic Maui",
+  "city_state": "Kahului, HI",
+  "page_name": "Chiropractic Maui",
+  "avatar": "favicon.png",
+  "avatar_emblem": "favicon.png",
+  "doctor": "Dr. James Urban"
+ },
+ "launch_label": "Round 1",
+ "summary_label": "4 Concepts, 8 Files (4:5 Feed + 9:16 Stories/Reels)",
+ "instructions": "",
+ "groups": [
+  {
+   "id": "free-consultation",
+   "label": "Free Consultation for New Patients",
+   "campaign": "Free Consultation for New Patients | Kahului, HI"
+  }
+ ],
+ "ads": [
+  {
+   "code": "A",
+   "group": "free-consultation",
+   "group_label": "Free Consultation for New Patients",
+   "campaign_label": "Free Consultation for New Patients | Kahului, HI",
+   "internal_label": "A: Gonstead Method",
+   "primary_text": "Dr. James Urban has over 35 years of experience and uses the Gonstead Method, with specific adjustments tailored to your spine. New patients can start with a Free Consultation at Chiropractic Maui, 444 Hana Hwy Ste 213B in Kahului. Tap Learn More to request yours.",
+   "headline": "Free Chiropractic Consultation in Kahului",
+   "description": "Over 35 years of experience. Gonstead Method.",
+   "cta": "Learn More",
+   "locations": "Kahului, HI",
+   "type": "static",
+   "format_label": "Static 4:5",
+   "feed_image": "assets/chiropractic-maui-A-gonstead-4x5.png",
+   "aspect": "4x5",
+   "story_image": "assets/chiropractic-maui-A-gonstead-9x16.png"
+  },
+  {
+   "code": "B",
+   "group": "free-consultation",
+   "group_label": "Free Consultation for New Patients",
+   "campaign_label": "Free Consultation for New Patients | Kahului, HI",
+   "internal_label": "B: Back Pain and Sciatica",
+   "primary_text": "Back pain or sciatica getting in the way of life on Maui? Dr. James Urban uses specific Gonstead adjustments tailored to your spine, with over 35 years of experience. New Patient Offer: Free Consultation for New Patients at Chiropractic Maui in Kahului. Tap Learn More to request yours.",
+   "headline": "Dealing With Back Pain or Sciatica on Maui?",
+   "description": "Specific Gonstead adjustments tailored to your spine.",
+   "cta": "Learn More",
+   "locations": "Kahului, HI",
+   "type": "static",
+   "format_label": "Static 4:5",
+   "feed_image": "assets/chiropractic-maui-B-back-pain-4x5.png",
+   "aspect": "4x5",
+   "story_image": "assets/chiropractic-maui-B-back-pain-9x16.png"
+  },
+  {
+   "code": "C",
+   "group": "free-consultation",
+   "group_label": "Free Consultation for New Patients",
+   "campaign_label": "Free Consultation for New Patients | Kahului, HI",
+   "internal_label": "C: Specific Care",
+   "primary_text": "No twisting routines. No one-size-fits-all care. At Chiropractic Maui, Dr. James Urban analyzes your spine and uses specific Gonstead adjustments built for you. New patients can start with a Free Consultation in Kahului. Tap Learn More to request yours.",
+   "headline": "Specific Chiropractic Care Built for Your Spine",
+   "description": "Free Consultation for New Patients in Kahului.",
+   "cta": "Learn More",
+   "locations": "Kahului, HI",
+   "type": "static",
+   "format_label": "Static 4:5",
+   "feed_image": "assets/chiropractic-maui-C-specific-care-4x5.png",
+   "aspect": "4x5",
+   "story_image": "assets/chiropractic-maui-C-specific-care-9x16.png"
+  },
+  {
+   "code": "D",
+   "group": "free-consultation",
+   "group_label": "Free Consultation for New Patients",
+   "campaign_label": "Free Consultation for New Patients | Kahului, HI",
+   "internal_label": "D: Patient Reviews",
+   "primary_text": "\"This amazing man has Healing Hands!\" Diane N., Google Review. Chiropractic Maui is a 4.9-star rated practice in Kahului, and Dr. James Urban has over 35 years of experience. New patients can start with a Free Consultation. Tap Learn More to request yours.",
+   "headline": "4.9-Star Rated Chiropractor in Kahului",
+   "description": "Free Consultation for New Patients.",
+   "cta": "Learn More",
+   "locations": "Kahului, HI",
+   "type": "static",
+   "format_label": "Static 4:5",
+   "feed_image": "assets/chiropractic-maui-D-reviews-4x5.png",
+   "aspect": "4x5",
+   "story_image": "assets/chiropractic-maui-D-reviews-9x16.png"
+  }
+ ]
+}
