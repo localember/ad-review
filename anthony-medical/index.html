@@ -335,7 +335,7 @@ body{padding-bottom:calc(var(--bar-h) + 16px)}
 .note-wrap{margin-top:12px}
 .note-wrap[hidden]{display:none}
 .note-wrap label{display:block;font-weight:700;font-size:14.5px;color:var(--ink);margin:0 2px 6px}
-.note-wrap textarea{display:block;width:100%;min-height:92px;resize:vertical;border:1.5px solid #C9B08A;border-radius:10px;padding:10px 12px;font:500 16px/1.45 "Inter",system-ui,sans-serif;color:var(--ink);background:#fff}
+.note-wrap textarea{display:block;width:100%;min-height:92px;resize:vertical;border:1.5px solid #B45309;border-radius:10px;padding:10px 12px;font:500 16px/1.45 "Inter",system-ui,sans-serif;color:var(--ink);background:#fff}
 .note-wrap textarea:focus{outline:3px solid #F2B441;outline-offset:1px;border-color:var(--amber)}
 .note-hint{margin:6px 2px 0;font-size:12.5px;color:var(--muted)}
 .page-note-slot{max-width:1240px;margin:0 auto;padding:0 32px 8px}
@@ -787,13 +787,13 @@ body.modal-open .toast{top:16px;bottom:auto}
     }
     L.push('');
     L.push('Notes for the whole review:');
-    L.push((state.page_note||'').trim() ? state.page_note : '  None');
+    L.push((state.page_note||'').trim() ? (state.page_note||'').trim() : '  None');
     return L.join('\n');
   }
   function buildPayload(reviewer){
     var k=counts();
     var decisions=codes.map(function(c){ return {code:c, internal_label:meta[c].internal_label, status: statusOf(c)==='approved'?'approved':statusOf(c)==='changes'?'needs_changes':'not_reviewed', note: statusOf(c)==='changes'?noteOf(c):(noteOf(c)||'')}; });
-    var pn=state.page_note||'';
+    var pn=(state.page_note||'').trim();
     if(pn.trim()) decisions.push({code:'PAGE', internal_label:'Notes for the whole review', status:'note', note:pn});
     return {
       client: cfg.practice,
@@ -824,7 +824,7 @@ body.modal-open .toast{top:16px;bottom:auto}
       if(openUl) openUl.innerHTML=openNoted.map(function(c){return '<li><b>'+esc(c)+'</b><span>'+esc(meta[c].internal_label)+'<span class="cm">&ldquo;'+esc(noteOf(c))+'&rdquo;</span></span></li>';}).join('');
     }
     var pageWrap=document.getElementById('ml-page');
-    var pnModal=state.page_note||'';
+    var pnModal=(state.page_note||'').trim();
     if(pageWrap){
       pageWrap.hidden=!pnModal.trim();
       var pel=document.getElementById('modal-page-note');
